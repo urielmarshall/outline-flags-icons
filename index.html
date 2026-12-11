@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outline Flags Icons — 250 minimal outline country flags</title>
+<meta name="description" content="250 minimal outline flag icons for every country. Free SVG, CSS and sprite. Color them with CSS.">
+<link rel="stylesheet" href="css/outline-flags-icons.min.css">
+<style>
+  :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --line:#e7e5e4; --card:#fff; --accent:#1c1917; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0c0a09; --fg:#f5f5f4; --muted:#a8a29e; --line:#292524; --card:#1c1917; --accent:#f5f5f4; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  header { max-width:1100px; margin:0 auto; padding:56px 24px 24px; }
+  h1 { font-size:40px; line-height:1.1; margin:0 0 12px; letter-spacing:-.02em; display:flex; align-items:center; gap:14px; }
+  header p { color:var(--muted); margin:0 0 20px; max-width:620px; }
+  .links a { color:var(--fg); margin-right:18px; font-weight:500; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; overflow:auto; font-size:13px; }
+  .bar { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); }
+  .bar-in { max-width:1100px; margin:0 auto; padding:14px 24px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  input[type=search] { flex:1; min-width:200px; padding:10px 14px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--fg); font:inherit; }
+  label { color:var(--muted); font-size:13px; display:flex; gap:8px; align-items:center; }
+  input[type=color] { width:32px; height:28px; border:1px solid var(--line); border-radius:6px; padding:0; background:none; }
+  main { max-width:1100px; margin:0 auto; padding:24px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:10px; }
+  button.card { all:unset; cursor:pointer; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 8px 12px; text-align:center; transition:border-color .15s, transform .15s; }
+  button.card:hover, button.card:focus-visible { border-color:var(--accent); transform:translateY(-1px); }
+  .card .ofi { font-size:var(--size,40px); color:var(--icon,currentColor); }
+  .card .name { font-size:12px; margin-top:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card code { font-size:11px; color:var(--muted); }
+  .count { color:var(--muted); font-size:13px; margin-bottom:12px; }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px); opacity:0; background:var(--fg); color:var(--bg); padding:10px 16px; border-radius:10px; font-size:13px; transition:.2s; pointer-events:none; }
+  .toast.show { opacity:1; transform:translateX(-50%); }
+  footer { max-width:1100px; margin:0 auto; padding:24px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="ofi ofi-br"></span>Outline Flags Icons</h1>
+  <p>250 minimal outline flags for every country and territory. Pure SVG, inherits your text color, scales with font size. Free and MIT licensed.</p>
+  <div class="links">
+    <a href="https://github.com/urielmarshall/outline-flags-icons">GitHub</a>
+    <a href="https://github.com/urielmarshall/outline-flags-icons#readme">Docs</a>
+    <a href="https://github.com/urielmarshall/outline-flags-icons/archive/refs/heads/main.zip">Download ZIP</a>
+  </div>
+  <pre>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/urielmarshall/outline-flags-icons@main/css/outline-flags-icons.min.css"&gt;
+
+&lt;span class="ofi ofi-br"&gt;&lt;/span&gt;</pre>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <input type="search" id="q" placeholder="Search by country or code…" autocomplete="off">
+  <label>Color <input type="color" id="color" value="#1c1917"></label>
+  <label>Size <input type="range" id="size" min="20" max="72" value="40"></label>
+  <label><input type="checkbox" id="copySvg"> Copy SVG</label>
+</div></div>
+
+<main>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>Click a flag to copy its class name (or its SVG markup with “Copy SVG” on).</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+(async () => {
+  const grid = document.getElementById("grid");
+  const q = document.getElementById("q");
+  const count = document.getElementById("count");
+  const toast = document.getElementById("toast");
+  const copySvg = document.getElementById("copySvg");
+  const countries = await (await fetch("country.json")).json();
+
+  const colorInput = document.getElementById("color");
+  if (matchMedia("(prefers-color-scheme: dark)").matches) colorInput.value = "#f5f5f4";
+  const applyColor = () => grid.style.setProperty("--icon", colorInput.value);
+  colorInput.oninput = applyColor; applyColor();
+  document.getElementById("size").oninput = e => grid.style.setProperty("--size", e.target.value + "px");
+
+  grid.innerHTML = countries.map(c =>
+    `<button class="card" data-code="${c.code}" data-search="${(c.name + " " + c.code).toLowerCase()}" title="${c.name}">
+       <span class="ofi ofi-${c.code}"></span>
+       <div class="name">${c.name}</div>
+       <code>ofi-${c.code}</code>
+     </button>`).join("");
+
+  const cards = [...grid.children];
+  const filter = () => {
+    const term = q.value.trim().toLowerCase();
+    let n = 0;
+    cards.forEach(el => { const show = !term || el.dataset.search.includes(term); el.hidden = !show; n += show; });
+    count.textContent = `${n} flag${n === 1 ? "" : "s"}`;
+  };
+  q.oninput = filter; filter();
+
+  let t;
+  const say = msg => { toast.textContent = msg; toast.classList.add("show"); clearTimeout(t); t = setTimeout(() => toast.classList.remove("show"), 1400); };
+  grid.onclick = async e => {
+    const card = e.target.closest(".card"); if (!card) return;
+    const code = card.dataset.code;
+    const text = copySvg.checked
+      ? (await (await fetch(`flags/${code}.svg`)).text()).trim()
+      : `<span class="ofi ofi-${code}"></span>`;
+    try { await navigator.clipboard.writeText(text); say(copySvg.checked ? `Copied ${code}.svg` : `Copied ofi-${code}`); }
+    catch { say(text); }
+  };
+})();
+</script>
+</body>
+</html>

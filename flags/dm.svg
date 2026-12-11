@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="clip_dm">
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_dm)">
+  <path d="M2 10.1H7.21M10.1 7.21L10.1 2"/>
+  <path d="M13.9 2L13.9 7.21M16.79 10.1H22"/>
+  <path d="M22 13.9H16.79M13.9 16.79L13.9 22"/>
+  <path d="M10.1 22L10.1 16.79M7.21 13.9H2"/>
+</g>
+<g clip-path="url(#clip_dm)">
+  <circle cx="12" cy="12" r="4.2" stroke-width="1"/>
+  <ellipse cx="12" cy="12" rx="0.9" ry="1.6" stroke-width="0.75"/>
+  <circle cx="12" cy="8.8" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="13.88" cy="9.41" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="15.04" cy="11.01" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="15.04" cy="12.99" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="13.88" cy="14.59" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="15.2" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="10.12" cy="14.59" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="8.96" cy="12.99" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="8.96" cy="11.01" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="10.12" cy="9.41" r="0.43" fill="currentColor" stroke="none"/>
+</g>
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</svg>

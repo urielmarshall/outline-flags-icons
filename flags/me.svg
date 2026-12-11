@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="clip_me">
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_me)">
+  <path d="M9 3.6H15C19.3 3.6 20.4 4.7 20.4 9V15C20.4 19.3 19.3 20.4 15 20.4H9C4.7 20.4 3.6 19.3 3.6 15V9C3.6 4.7 4.7 3.6 9 3.6Z" stroke-width="1"/>
+</g>
+<g clip-path="url(#clip_me)">
+  <path d="M12 11.34L10.74 9.87L8.22 9.03L8.85 10.29L7.8 10.71L8.85 11.65L8.22 12.39L10.53 13.02L10.84 14.7L9.9 16.17L12 15.33L14.1 16.17L13.16 14.7L13.47 13.02L15.78 12.39L15.15 11.65L16.2 10.71L15.15 10.29L15.78 9.03L13.26 9.87L12 11.34Z" stroke-width="0.75"/>
+  <circle cx="10.95" cy="9.34" r="0.58" stroke-width="0.75"/>
+  <circle cx="13.05" cy="9.34" r="0.58" stroke-width="0.75"/>
+</g>
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</svg>

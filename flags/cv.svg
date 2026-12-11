@@ -1,0 +1,26 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="clip_cv">
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_cv)">
+  <path d="M2 12H22" stroke-width="1"/>
+  <path d="M2 13.6H22" stroke-width="1"/>
+  <path d="M2 15.2H22" stroke-width="1"/>
+  <path d="M2 16.8H22" stroke-width="1"/>
+</g>
+<g clip-path="url(#clip_cv)">
+  <circle cx="8.6" cy="10.4" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="10.95" cy="11.16" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="12.4" cy="13.16" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="12.4" cy="15.64" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="10.95" cy="17.64" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="8.6" cy="18.4" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="6.25" cy="17.64" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="4.8" cy="15.64" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="4.8" cy="13.16" r="0.43" fill="currentColor" stroke="none"/>
+  <circle cx="6.25" cy="11.16" r="0.43" fill="currentColor" stroke="none"/>
+</g>
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</svg>

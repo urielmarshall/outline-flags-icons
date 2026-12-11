@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<clipPath id="clip_mo">
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_mo)">
+  <path d="M6 16.4Q6.6 15.8 7.2 16.4Q7.8 17 8.4 16.4Q9 15.8 9.6 16.4Q10.2 17 10.8 16.4Q11.4 15.8 12 16.4Q12.6 17 13.2 16.4Q13.8 15.8 14.4 16.4Q15 17 15.6 16.4Q16.2 15.8 16.8 16.4Q17.4 17 18 16.4Q18.6 15.8 19.2 16.4" stroke-width="0.75"/>
+  <path d="M7 18.2Q7.6 17.6 8.2 18.2Q8.8 18.8 9.4 18.2Q10 17.6 10.6 18.2Q11.2 18.8 11.8 18.2Q12.4 17.6 13 18.2Q13.6 18.8 14.2 18.2Q14.8 17.6 15.4 18.2Q16 18.8 16.6 18.2Q17.2 17.6 17.8 18.2" stroke-width="0.75"/>
+</g>
+<g clip-path="url(#clip_mo)">
+  <path d="M9 14.4A3 3 0 0 0 15 14.4" stroke-width="0.75"/>
+  <path d="M12 14V9.6M12 14C10.6 13.6 9.8 12.4 9.8 11C10.8 11.4 11.6 12.4 12 14ZM12 14C13.4 13.6 14.2 12.4 14.2 11C13.2 11.4 12.4 12.4 12 14Z" stroke-width="0.75"/>
+  <path d="M12 13.6C11.2 12.4 11.2 10.8 12 9.6C12.8 10.8 12.8 12.4 12 13.6Z" stroke-width="0.75"/>
+  <circle cx="7.3" cy="9.89" r="0.45" fill="currentColor" stroke="none"/>
+  <circle cx="9.13" cy="7.5" r="0.45" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="6.6" r="0.45" fill="currentColor" stroke="none"/>
+  <circle cx="14.87" cy="7.5" r="0.45" fill="currentColor" stroke="none"/>
+  <circle cx="16.7" cy="9.89" r="0.45" fill="currentColor" stroke="none"/>
+</g>
+<path d="M9 2H15C20.02 2 22 3.98 22 9V15C22 20.02 20.02 22 15 22H9C3.98 22 2 20.02 2 15V9C2 3.98 3.98 2 9 2Z"/>
+</svg>

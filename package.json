@@ -1,0 +1,36 @@
+{
+  "name": "outline-flags-icons",
+  "version": "1.0.0",
+  "description": "250 minimal outline flag icons for every country — SVG, CSS and sprite. Color them with CSS like any icon font.",
+  "main": "css/outline-flags-icons.css",
+  "style": "css/outline-flags-icons.css",
+  "files": [
+    "flags",
+    "css",
+    "sprite",
+    "country.json"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "keywords": [
+    "flags",
+    "flag-icons",
+    "outline",
+    "icons",
+    "svg",
+    "country",
+    "countries",
+    "iso-3166",
+    "css"
+  ],
+  "homepage": "https://github.com/urielmarshall/outline-flags-icons",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/urielmarshall/outline-flags-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/urielmarshall/outline-flags-icons/issues"
+  },
+  "license": "MIT"
+}
