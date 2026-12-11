@@ -8,9 +8,6 @@
 <link rel="stylesheet" href="css/outline-flags-icons.min.css">
 <style>
   :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --line:#e7e5e4; --card:#fff; --accent:#1c1917; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0c0a09; --fg:#f5f5f4; --muted:#a8a29e; --line:#292524; --card:#1c1917; --accent:#f5f5f4; }
-  }
   * { box-sizing: border-box; }
   body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--fg); }
   header { max-width:1100px; margin:0 auto; padding:56px 24px 24px; }
@@ -26,6 +23,7 @@
   main { max-width:1100px; margin:0 auto; padding:24px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:10px; }
   button.card { all:unset; cursor:pointer; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 8px 12px; text-align:center; transition:border-color .15s, transform .15s; }
+  button.card[hidden] { display:none; }
   button.card:hover, button.card:focus-visible { border-color:var(--accent); transform:translateY(-1px); }
   .card .ofi { font-size:var(--size,40px); color:var(--icon,currentColor); }
   .card .name { font-size:12px; margin-top:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -38,7 +36,7 @@
 </head>
 <body>
 <header>
-  <h1><span class="ofi ofi-br"></span>Outline Flags Icons</h1>
+  <h1><span class="ofi ofi-rs"></span>Outline Flags Icons</h1>
   <p>250 minimal outline flags for every country and territory. Pure SVG, inherits your text color, scales with font size. Free and MIT licensed.</p>
   <div class="links">
     <a href="https://github.com/urielmarshall/outline-flags-icons">GitHub</a>
@@ -74,7 +72,6 @@
   const countries = await (await fetch("country.json")).json();
 
   const colorInput = document.getElementById("color");
-  if (matchMedia("(prefers-color-scheme: dark)").matches) colorInput.value = "#f5f5f4";
   const applyColor = () => grid.style.setProperty("--icon", colorInput.value);
   colorInput.oninput = applyColor; applyColor();
   document.getElementById("size").oninput = e => grid.style.setProperty("--size", e.target.value + "px");
